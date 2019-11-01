@@ -1,8 +1,6 @@
 # Introduction to Atext
 
-This document defines the atext syntax. 
-
-Atext is a text document in an intuitive, human-readable format for storing structured data as a Conceptual Data graph. Metadata required to interpret the structured data is included in the atext document, making it portable across applications. 
+Atext is an intuitive, human-readable format for storing structured data in a text file which can be easily ingested into an Amorfs Conceptual Data graph. Metadata required to interpret the structured data is included in the atext document, making it portable across applications. 
 
 Atext is different from other data formats because it includes, and distinguishes between, underlying information concepts, the relationships between them, and the data expressing them. 
 
@@ -27,7 +25,7 @@ It is not necessary to declare a concept tag. Any of the linked expressions can 
 
 The information is structured using associations between concepts. They are associated in groups of three, the subject, a predicate and an object.  
 
-Incredibly, only two predicates are needed to capture all the common structures in contemporary digital data, including tables and indexes, parameter-value pairs, and hierarchies. 
+Incredibly, only two Amorfs predicates are needed to capture all the common structures in contemporary digital data, including tables and indexes, parameter-value pairs, and hierarchies. 
 
 Those two predicates, and the symbols that represent them in atext, are:
 
