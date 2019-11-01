@@ -2,9 +2,9 @@ An Atext document allows writing down Conceptual Data in a compact textual form.
 
 Comments may be given after a ‘//‘ that is not part of another lexical token and continue to the end of the line.
 
-1. Concept Terms
-2. Which-is association
-3. Has-a association
+1. [Concept Terms](https://github.com/amorfs/atext/wiki/1.-Concept-terms)
+2. [Which-is association](https://github.com/amorfs/atext/wiki/2.-which-is-association)
+3. [Has-a association](https://github.com/amorfs/atext/wiki/3.-has-a-association)
 4. Expression Lists
 5. Concept Lists
 7. Expression Terms
