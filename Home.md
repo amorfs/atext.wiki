@@ -1,10 +1,10 @@
-# Introduction to Text
+# Introduction to Atext
 
-This document defines the Structured Text syntax. 
+This document defines the atext syntax. 
 
-Atext is a text document in an intuitive, human-readable format for storing structured data as a Conceptual Data graph. Metadata required to interpret the structured data is included in the Structured Text document, making it portable across applications. 
+Atext is a text document in an intuitive, human-readable format for storing structured data as a Conceptual Data graph. Metadata required to interpret the structured data is included in the atext document, making it portable across applications. 
 
-Structured Text is different from other data formats because it includes, and distinguishes between, underlying information concepts, the relationships between them, and the data expressing them. 
+Atext is different from other data formats because it includes, and distinguishes between, underlying information concepts, the relationships between them, and the data expressing them. 
 
 The distinction between a concept and its expressions is illustrated in the example below. 
 
@@ -21,7 +21,7 @@ More expressions can be added to make data easy to match and avoid duplicates an
 #spidey <https://ru.wikipedia.org/wiki/Человек-паук> {russian}
 ```
 
-Human and machine-readable expressions are encouraged, especially URIs to universally recognised authorities. In this way, individual concepts in the Structured Text become unambiguous. Concepts inside the curly braces after an expression describe data type, language, unit of measure or other relevant facts to aid comprehension.
+Human and machine-readable expressions are encouraged, especially URIs to universally recognised authorities. In this way, individual concepts in the text become unambiguous. Concepts inside the curly braces after an expression describe data type, language, unit of measure or other relevant facts to aid comprehension.
 
 It is not necessary to declare a concept tag. Any of the linked expressions can be subsequently used to refer to the underlying concept.
 
@@ -29,21 +29,21 @@ The information is structured using associations between concepts. They are asso
 
 Incredibly, only two predicates are needed to capture all the common structures in contemporary digital data, including tables and indexes, parameter-value pairs, and hierarchies. 
 
-Those two predicates, and the symbols that represent them in structured text, are:
+Those two predicates, and the symbols that represent them in atext, are:
 
 Symbol | Predicate |		Purpose
 :---: | --- | ---
 `-` 	| has one or more 	| hierarchy, table/field, file structure  
 `[…]` 	| which is/are 		| classification, parameter/value, heading/column
 
-Here is some structured text to illustrate the predicate symbols in action: 
+Here is some text to illustrate the predicate symbols in action: 
 
 ```
 Marvel universe 
 	- fictional superhero [ Spider-Man, Green Goblin ]
 ```
 
-The structured text above can be read as: “The Marvel Universe has one or more fictional superheroes which are Spiderman and Green Goblin”.
+The text above can be read as: “The Marvel Universe has one or more fictional superheroes which are Spiderman and Green Goblin”.
 
 When that text is processed, the following concepts are created. 
 
@@ -55,7 +55,7 @@ When that text is processed, the following concepts are created.
 	6.	Green Goblin
 	7.	Marvel universe has a fictional superhero which is Green Goblin
 
-Notice that even the associations (3, 5 and 7) become concepts in their own right. The first association (3) is then used in the later associations (5 and 7). This recursive behaviour enables structured text to be very precise about the meaning assigned to any concept, general or specific.
+Notice that even the associations (3, 5 and 7) become concepts in their own right. The first association (3) is then used in the later associations (5 and 7). This recursive behaviour enables atext to be very precise about the meaning assigned to any concept, general or specific.
 
 Association concepts can also be assigned to a concept tag and used subsequently. 
 
@@ -66,9 +66,9 @@ Marvel universe
 #hero [ Green Goblin ]
 ```
 
-In the example above, the “Marvel universe has a fictional superhero” concept is assigned to the #hero concept tag.  Structured Text expects the associated concept tag to be in brackets after the object concept. It can then be used in subsequent associations.
+In the example above, the “Marvel universe has a fictional superhero” concept is assigned to the #hero concept tag.  Atext expects the associated concept tag to be in brackets after the object concept. It can then be used in subsequent associations.
 
-Here is a more comprehensive example to illustrate additional features of Structured Text.
+Here is a more comprehensive example to illustrate additional features of atext.
 
 ```
 This document 
@@ -108,9 +108,9 @@ Fictional Universe [
 #6 <https://en.wikipedia.org/wiki/Enemy>
 ```
 
-This example introduces many of features of Structured Text: concepts, associations, expressions in human and machine languages, has-a and which-is predicates, constants, concept tags, synonymous expressions for a single concept and reflexive association.
+This example introduces many of features of atext: concepts, associations, expressions in human and machine languages, has-a and which-is predicates, constants, concept tags, synonymous expressions for a single concept and reflexive association.
 
-Here is a brief explanation of each line and the corresponding structured text features. The rest of this section describes them in more detail.
+Here is a brief explanation of each line and the corresponding atext features. The rest of this section describes them in more detail.
 
 ```
 This document 
@@ -118,7 +118,7 @@ This document
 	- unit of measure [ ton #tons ]
 ```
 
-Information for the parser about how to interpret the structured text document is associated with the “This document” concept. 
+Information for the parser about how to interpret an atext document is associated with the “This document” concept. 
 
 “This document has a language which is english which is the default.”
 
@@ -162,7 +162,7 @@ Fictional Universe which is Marvel has a person which is Green Goblin.
 				+ max bench press [ 10 {#tons} ]
 ```
 
-This snippet of structured text describes the Spider-Man concept in the Marvel Person association.
+This snippet of text describes the Spider-Man concept in the Marvel Person association.
 
 Spider-Man is expressed in english and russian. The curly braces indicate to the parser that the expression is in russian language. 
 
