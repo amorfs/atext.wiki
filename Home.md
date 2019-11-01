@@ -6,7 +6,7 @@ Atext is a text document in an intuitive, human-readable format for storing stru
 
 Atext is different from other data formats because it includes, and distinguishes between, underlying information concepts, the relationships between them, and the data expressing them. 
 
-The distinction between a concept and its expressions is illustrated in the example below. 
+The distinction between a concept and its expressions is illustrated in the example below. The concepts are from https://www.w3.org/TR/turtle/ so the formats can be easily compared.
 
 ```
 #spidey 	Spider-Man | Spidey | Peter Parker | Spiderman
@@ -47,13 +47,13 @@ The text above can be read as: “The Marvel Universe has one or more fictional 
 
 When that text is processed, the following concepts are created. 
 
-	1.	Marvel universe
-	2.	fictional superhero
-	3.	Marvel universe has a fictional superhero
-	4.	Spider-Man
-	5.	Marvel universe has a fictional superhero which is Spider-Man
-	6.	Green Goblin
-	7.	Marvel universe has a fictional superhero which is Green Goblin
+1.	Marvel universe
+2.	fictional superhero
+3.	Marvel universe has a fictional superhero
+4.	Spider-Man
+5.	Marvel universe has a fictional superhero which is Spider-Man
+6.	Green Goblin
+7.	Marvel universe has a fictional superhero which is Green Goblin
 
 Notice that even the associations (3, 5 and 7) become concepts in their own right. The first association (3) is then used in the later associations (5 and 7). This recursive behaviour enables atext to be very precise about the meaning assigned to any concept, general or specific.
 
