@@ -4,7 +4,7 @@ Atext is an intuitive, human-readable format for storing structured data in a te
 
 Atext is different from other data formats because it includes, and distinguishes between, underlying information concepts, the relationships between them, and the data expressing them. 
 
-The distinction between a concept and its expressions is illustrated in the example below. The concepts are from https://www.w3.org/TR/turtle/ so the formats can be easily compared.
+The distinction between a concept and its expressions is illustrated in the example below. The concepts are from https://www.w3.org/TR/turtle/ so Atext and Turtle (RDF graphs) can be easily compared.
 
 ```
 #spidey 	Spider-Man | Spidey | Peter Parker | Spiderman
