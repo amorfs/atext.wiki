@@ -1,5 +1,3 @@
-# Introduction to Atext
-
 Atext is an intuitive, human-readable format for storing structured data in a text file which can be easily ingested into an Amorfs Conceptual Data graph. Metadata required to interpret the structured data is included in the atext document, making it portable across applications. 
 
 Atext is different from other data formats because it includes, and distinguishes between, underlying information concepts, the relationships between them, and the data expressing them. 
