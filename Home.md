@@ -151,7 +151,7 @@ Concept tags are included with expressions like Marvel and Person so they can be
 
 The #goblin concept is in brackets because it is assigned to the association that was created between Green Goblin and Marvel. That association, fully expressed, is:
 
-Fictional Universe which is Marvel has a person which is Green Goblin.
+> Fictional Universe which is Marvel has a person which is Green Goblin.
 
 ```			…
 			Spiderman | Человек-паук {#ru} #5 (#spidey)
@@ -166,17 +166,17 @@ Spider-Man is expressed in english and russian. The curly braces indicate to the
 
 What is the difference between the #5 and #spidey concept tags? The #5 tag is Spiderman himself, and is used subsequently to link more expressions for Spiderman. The #spidey tag, in brackets, points to the association that was created between Spiderman and Marvel. That relationship, fully expressed, is:
 
-Fictional Universe which is Marvel has a person which is Spiderman.
+> Fictional Universe which is Marvel has a person which is Spiderman.
 
 In the context of that relationship, some additional information is provided, namely the creators Stan Lee and Steve Ditko. The “-“ means the association is contextual. The association is:
 
-…person which is Spiderman has a creator which is Stan Lee
+> …person which is Spiderman has a creator which is Stan Lee
 
 The date in brackets after “creator” locates the association in a timeline. Dates can be moments in time, periods of time, or open ended. Being in brackets, the date applies to the association that was made. Without the brackets, the date applies to the concept, as shown for Stan Lee.
 
 Spiderman’s maximum bench press is shown as 10 tons. The “+” means the association is with Spiderman (#5), not his association to Marvel comics (#spidey). The bench press association is:
 
-Spiderman has a max bench press which is 10 {#tons}.
+> Spiderman has a max bench press which is 10 {#tons}.
 
 The curly brackets contain concepts that aid comprehension of an individual expression. They may describe the data type, language, unit of measure or other relevant facts. The parser is free to use this information to store expressions more efficiently. Browsers use it to select the most useful expression for a particular user or mode of communication. Processors use it to consolidate data from different sources and eliminate redundancy and inaccuracy.
 
