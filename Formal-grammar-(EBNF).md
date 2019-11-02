@@ -1,16 +1,30 @@
 This page describes the formal grammar for a well-formed atext document. It used a simple Extended Backus-Naur Form (EBNF) notation, defined in [XML 1.0 EBNF-NOTATION](https://www.w3.org/TR/xml/#sec-notation).
 
 ```
-[ 1] structextDoc	::= statement *
-[ 2] statement	        ::= baseConceptTerm 
-[ 3] baseConceptTerm    ::= concept (hasa conceptTerm?)* (whichis conceptTerm (',' conceptTerm)* whichisEnd)?
-[ 4] conceptTerm	::= concept ('('TAG')')? (hasa conceptTerm?)* (whichis conceptTerm (',' conceptTerm)* whichisEnd)?
-[ 5] hasa		::= '-' | '--' | '+' | '++'
-[ 6] whichis  	        ::= '['
-[ 7] whichisEnd 	::= ']'
-[ 8] concept		::= (expressionTerm (‘|’ expressionTerm)*)? TAG?
-[ 9] expressionTerm	::= (expression ('{'concept’}’)?)
-[10] expression	        ::= TextLiteral | NumericLiteral | BooleanLiteral | MIME
+structextDoc	::= statement*
+statement	::= baseConceptTerm 
+baseConceptTerm	::= concept (hasa conceptTerm?)* (whichis conceptTerm (',' conceptTerm)* whichisEnd)?
+conceptTerm	::= concept ('('TAG')')? (hasa conceptTerm?)* (whichis conceptTerm (',' conceptTerm)* whichisEnd)?
+hasa		::= '-' | '--' | '+' | '++'
+whichis         ::= '['
+whichisEnd      ::= ']'
 
-[11] TAG 		::= '#'[a-zA-Z0-9]+ ('-' [a-zA-Z0-9]+)*
+concept		::= (expressionTerm ('|' expressionTerm)*)? TAG?
+expressionTerm	::= (expression ('{'concept'}')?)
+expression	::= Text | Number | Boolean | MIME | iri /* TBD MIME  */
+
+Text 		::= '"' ([^#x22#x5C#xA#xD] | ECHAR | UCHAR)* '"' /* TBD Quote not required unless [ } - + etc  */
+Number		::= INTEGER | DECIMAL | DOUBLE
+Boolean		::= 'true' | 'false'
+iri		::= IRIREF 
+
+TAG 		::= '#'[a-zA-Z0-9]+ ('-' [a-zA-Z0-9]+)*
+
+INTEGER		::= [+-]? [0-9]+
+DECIMAL		::= [+-]? [0-9]* '.' [0-9]+
+DOUBLE		::= [+-]? ([0-9]+ '.' [0-9]* EXPONENT | '.' [0-9]+ EXPONENT | [0-9]+ EXPONENT)
+EXPONENT	::= [eE] [+-]? [0-9]+
+IRIREF		::= '<' ([^#x00-#x20<>"{}|^`\] | UCHAR)* '>' /* #x00=NULL #01-#x1F=control codes #x20=space */
+UCHAR		::= '\u' HEX HEX HEX HEX | '\U' HEX HEX HEX HEX HEX HEX HEX HEX
+HEX		::= [0-9] | [A-F] | [a-f]
 ```
