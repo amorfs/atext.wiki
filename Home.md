@@ -153,11 +153,10 @@ The #goblin concept is in brackets because it is assigned to the association tha
 
 > Fictional Universe which is Marvel has a person which is Green Goblin.
 
-```			…
-			Spiderman | Человек-паук {#ru} #5 (#spidey)
-				- creator (1962-08) [ Stan Lee 1922-2018, 
-							  Steve Ditko ]
-				+ max bench press [ 10 {#tons} ]
+```
+Spiderman | Человек-паук {#ru} #5 (#spidey)
+    - creator (1962-08) [ Stan Lee 1922-2018, Steve Ditko ]
+    + max bench press [ 10 {#tons} ]
 ```
 
 This snippet of text describes the Spider-Man concept in the Marvel Person association.
