@@ -34,7 +34,7 @@ Symbol | Predicate |		Purpose
 `-` 	| has one or more 	| hierarchy, table/field, file structure  
 `[…]` 	| which is/are 		| classification, parameter/value, heading/column
 
-Here is some text to illustrate the predicate symbols in action. In a text, always read the hyphen as “has one or more”, the open square bracket as “which is/are”, the comma as “and” and the vertical pipe (|) as “or”.  
+Here is some text to illustrate the predicate symbols in action. In atext, always read the hyphen as “has one or more”, the open square bracket as “which is/are”, the comma as “and” and the vertical pipe (|) as “or”.  
 
 ```
 Marvel universe 
