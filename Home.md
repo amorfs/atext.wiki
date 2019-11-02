@@ -21,11 +21,11 @@ More expressions can be added to make data easy to match and avoid duplicates an
 
 Human and machine-readable expressions are encouraged, especially URIs to universally recognised authorities. In this way, individual concepts in the text become unambiguous. Concepts inside the curly braces after an expression describe data type, language, unit of measure or other relevant facts to aid comprehension.
 
-It is not necessary to declare a concept tag. Any of the linked expressions can be subsequently used to refer to the underlying concept.
+It is not necessary to declare a concept tag. Any linked expression can be subsequently used to refer to the underlying concept.
 
-The information is structured using associations between concepts. They are associated in groups of three, the subject, a predicate and an object.  
+The information is structured using RDF-inspired associations between concepts. They are associated in groups of three, the subject, a predicate and an object.  
 
-Incredibly, only two Amorfs predicates are needed to capture all the common structures in contemporary digital data, including tables and indexes, parameter-value pairs, and hierarchies. 
+Atext implements a subset of Amorfs suitable for existing digital data. Incredibly, only two predicates are needed to capture all the common structures in use today, including tables and indexes, parameter-value pairs, and hierarchies. 
 
 Those two predicates, and the symbols that represent them in atext, are:
 
