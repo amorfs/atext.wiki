@@ -1,5 +1,8 @@
 This page describes the formal grammar for a well-formed atext document. It used a simple Extended Backus-Naur Form (EBNF) notation, defined in [XML 1.0 EBNF-NOTATION](https://www.w3.org/TR/xml/#sec-notation).
 
+The latest full version is maintained in a [.EBNF file](https://github.com/amorfs/atext/blob/master/atext.ebnf).
+
+
 ```
 structextDoc	::= statement*
 statement	::= baseConceptTerm 
